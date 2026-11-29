@@ -5,8 +5,32 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-11-19T09:39:39.249Z</updated>
+  <updated>2026-11-29T07:47:16.408Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>Funom Black Friday VN</title>
+    <link href="https://blog.ooork.com/posts/Funom%20Black%20Friday%20VN/"/>
+    <id>https://blog.ooork.com/posts/Funom%20Black%20Friday%20VN/</id>
+    <published>2026-11-29T07:44:38.000Z</published>
+    <updated>2026-11-29T07:44:38.000Z</updated>
+    <summary>Funom Black Friday VN 越南 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
+  <entry>
+    <title>蔭雲 TW 原生</title>
+    <link href="https://blog.ooork.com/posts/%E8%94%AD%E9%9B%B2%20TW%20%E5%8E%9F%E7%94%9F/"/>
+    <id>https://blog.ooork.com/posts/%E8%94%AD%E9%9B%B2%20TW%20%E5%8E%9F%E7%94%9F/</id>
+    <published>2026-11-28T07:48:54.000Z</published>
+    <updated>2026-11-28T07:48:54.000Z</updated>
+    <summary>蔭雲 TW 原生 台湾 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
+  <entry>
+    <title>SmartHost Las Vegas X3700</title>
+    <link href="https://blog.ooork.com/posts/SmartHost%20Las%20Vegas%20X3700/"/>
+    <id>https://blog.ooork.com/posts/SmartHost%20Las%20Vegas%20X3700/</id>
+    <published>2026-11-20T07:43:53.000Z</published>
+    <updated>2026-11-20T07:43:53.000Z</updated>
+    <summary>SmartHost Las Vegas X3700 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>VPS Nano DMCA</title>
     <link href="https://blog.ooork.com/posts/AVAHosting%20VPS%20Nano%20DMCA/"/>
@@ -382,29 +406,5 @@
     <published>2026-07-22T06:06:42.000Z</published>
     <updated>2026-07-22T06:06:42.000Z</updated>
     <summary>Panstar JPLite Starligth 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>CSTServer CVM EX JPX2</title>
-    <link href="https://blog.ooork.com/posts/CSTServer%20CVM%20EX%20JPX2/"/>
-    <id>https://blog.ooork.com/posts/CSTServer%20CVM%20EX%20JPX2/</id>
-    <published>2026-07-21T14:19:07.000Z</published>
-    <updated>2026-07-21T14:19:07.000Z</updated>
-    <summary>CSTServer CVM EX JPX2 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>DartNode West 13.99</title>
-    <link href="https://blog.ooork.com/posts/DartNode%20West%2013.99/"/>
-    <id>https://blog.ooork.com/posts/DartNode%20West%2013.99/</id>
-    <published>2026-07-18T07:11:08.000Z</published>
-    <updated>2026-07-18T07:11:08.000Z</updated>
-    <summary>DartNode West 13.99 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>CSTServer CVM EX LAX2</title>
-    <link href="https://blog.ooork.com/posts/CSTServer%20CVM%20EX%20LAX2/"/>
-    <id>https://blog.ooork.com/posts/CSTServer%20CVM%20EX%20LAX2/</id>
-    <published>2026-07-15T14:16:22.000Z</published>
-    <updated>2026-07-15T14:16:22.000Z</updated>
-    <summary>CSTServer CVM EX LAX2 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>
