@@ -5,8 +5,24 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-11-29T07:47:16.408Z</updated>
+  <updated>2026-11-30T11:13:25.398Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>ServerHost LA</title>
+    <link href="https://blog.ooork.com/posts/ServerHost%20LA/"/>
+    <id>https://blog.ooork.com/posts/ServerHost%20LA/</id>
+    <published>2026-11-30T10:37:03.000Z</published>
+    <updated>2026-11-30T10:37:03.000Z</updated>
+    <summary>ServerHost LA 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
+  <entry>
+    <title>Cloudnium LA</title>
+    <link href="https://blog.ooork.com/posts/Cloudnium%20LA/"/>
+    <id>https://blog.ooork.com/posts/Cloudnium%20LA/</id>
+    <published>2026-11-30T09:47:48.000Z</published>
+    <updated>2026-11-30T09:47:48.000Z</updated>
+    <summary>Cloudnium LA 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>Funom Black Friday VN</title>
     <link href="https://blog.ooork.com/posts/Funom%20Black%20Friday%20VN/"/>
@@ -390,21 +406,5 @@
     <published>2026-07-24T07:06:27.000Z</published>
     <updated>2026-07-24T07:06:27.000Z</updated>
     <summary>VMISS US.LA.TRI.Basic 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>Zouter 法兰克福 - BGP-Standard</title>
-    <link href="https://blog.ooork.com/posts/Zouter%20%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20-%20BGP-Standard/"/>
-    <id>https://blog.ooork.com/posts/Zouter%20%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20-%20BGP-Standard/</id>
-    <published>2026-07-22T14:00:13.000Z</published>
-    <updated>2026-07-22T14:44:58.000Z</updated>
-    <summary>Zouter 法兰克福 - BGP-Standard 欧洲 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>Panstar JPLite Starligth</title>
-    <link href="https://blog.ooork.com/posts/Panstar%20JPLite%20Starligth/"/>
-    <id>https://blog.ooork.com/posts/Panstar%20JPLite%20Starligth/</id>
-    <published>2026-07-22T06:06:42.000Z</published>
-    <updated>2026-07-22T06:06:42.000Z</updated>
-    <summary>Panstar JPLite Starligth 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>
