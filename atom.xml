@@ -5,8 +5,16 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-11-30T11:13:25.398Z</updated>
+  <updated>2026-12-01T11:34:52.601Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>SmartHost Japan</title>
+    <link href="https://blog.ooork.com/posts/SmartHost%20Japan/"/>
+    <id>https://blog.ooork.com/posts/SmartHost%20Japan/</id>
+    <published>2026-12-01T11:32:50.000Z</published>
+    <updated>2026-12-01T11:32:50.000Z</updated>
+    <summary>SmartHost Japan 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>ServerHost LA</title>
     <link href="https://blog.ooork.com/posts/ServerHost%20LA/"/>
@@ -398,13 +406,5 @@
     <published>2026-07-25T10:55:01.000Z</published>
     <updated>2026-07-25T10:55:01.000Z</updated>
     <summary>Orange BASIC-AP-1 SG 新加坡 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>VMISS US.LA.TRI.Basic</title>
-    <link href="https://blog.ooork.com/posts/VMISS%20US.LA.TRI.Basic/"/>
-    <id>https://blog.ooork.com/posts/VMISS%20US.LA.TRI.Basic/</id>
-    <published>2026-07-24T07:06:27.000Z</published>
-    <updated>2026-07-24T07:06:27.000Z</updated>
-    <summary>VMISS US.LA.TRI.Basic 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>

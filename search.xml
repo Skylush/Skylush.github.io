@@ -4,6 +4,35 @@
   
     
     <entry>
+      <title>【测评】【SmartHost】【SmartHost Japan】</title>
+      <link href="/posts/SmartHost%20Japan/"/>
+      <url>/posts/SmartHost%20Japan/</url>
+      
+        <content type="html"><![CDATA[<blockquote><p>本文为 SmartHost Japan VPS 测试数据整理，包含机器配置、硬件性能、线路质量、回程路由、延迟、IP 质量与流媒体解锁等结果。</p></blockquote><h2 id="机器配置"><a href="#机器配置" class="headerlink" title="机器配置"></a>机器配置</h2><table><thead><tr><th align="center">VPS 购买地址⬇️</th><th>优惠码</th><th align="center">SKU</th><th align="center">CPU</th><th align="center">RAM</th><th align="center">SSD</th><th align="center">Traffic</th><th align="center">IP</th><th align="center">限时价格</th></tr></thead><tbody><tr><td align="center"><a href="https://www.smarthost.net/aff.php?aff=396&pid=389">SmartHost</a></td><td><strong>BF2026-LLRF</strong></td><td align="center"><strong>NVME SSD- Black Friday 2025</strong></td><td align="center">1C</td><td align="center">1G</td><td align="center">20G</td><td align="center">2T&#x2F; 1Gbps</td><td align="center">IPv4&#x2F;IPv6</td><td align="center"><strong>10.95USD&#x2F;Annually</strong></td></tr></tbody></table><hr><h2 id="系统参数硬件性能"><a href="#系统参数硬件性能" class="headerlink" title="系统参数硬件性能"></a>系统参数硬件性能</h2><hr><p><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201181820155.png" alt="image-20261201181820155"></p><hr><h2 id="ITdog-—-IPv4-质量测试"><a href="#ITdog-—-IPv4-质量测试" class="headerlink" title="ITdog — IPv4 质量测试"></a>ITdog — IPv4 质量测试</h2><table><thead><tr><th align="center">CM</th><th align="center">CU</th><th align="center">CT</th></tr></thead><tbody><tr><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184425441.png" alt="image-20261201184425441"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184537534.png" alt="image-20261201184537534"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184444720.png" alt="image-20261201184444720"></td></tr></tbody></table><p><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184839046.png" alt="image-20261201184839046"></p><hr><h2 id="Connectivity"><a href="#Connectivity" class="headerlink" title="Connectivity"></a>Connectivity</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184119960.png" alt="image-20261201184119960"></th></tr></thead></table><hr><h2 id="去程路由"><a href="#去程路由" class="headerlink" title="去程路由"></a>去程路由</h2><table><thead><tr><th align="center"></th><th align="center">CM</th><th align="center">CU</th><th align="center">CT</th></tr></thead><tbody><tr><td align="center">北京</td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201184932098.png" alt="image-20261201184932098"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185007491.png" alt="image-20261201185007491"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185036539.png" alt="image-20261201185036539"></td></tr><tr><td align="center">上海</td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185108360.png" alt="image-20261201185108360"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185144274.png" alt="image-20261201185144274"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185214964.png" alt="image-20261201185214964"></td></tr><tr><td align="center">广东</td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185244007.png" alt="image-20261201185244007"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185317879.png" alt="image-20261201185317879"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185403780.png" alt="image-20261201185403780"></td></tr></tbody></table><hr><h2 id="回程路由"><a href="#回程路由" class="headerlink" title="回程路由"></a>回程路由</h2><table><thead><tr><th align="center">北京</th><th align="center">上海</th><th align="center">广东</th></tr></thead><tbody><tr><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201181928629.png" alt="image-20261201181928629"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201181944359.png" alt="image-20261201181944359"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182001941.png" alt="image-20261201182001941"></td></tr></tbody></table><hr><h2 id="国内三网延迟"><a href="#国内三网延迟" class="headerlink" title="国内三网延迟"></a>国内三网延迟</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201181907065.png" alt="image-20261201181907065"></th></tr></thead></table><hr><h2 id="IP-质量"><a href="#IP-质量" class="headerlink" title="IP 质量"></a>IP 质量</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201181842124.png" alt="image-20261201181842124"></th></tr></thead></table><hr><h2 id="流媒体解锁"><a href="#流媒体解锁" class="headerlink" title="流媒体解锁"></a>流媒体解锁</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182035603.png" alt="image-20261201182035603"></th></tr></thead></table><h2 id="TCP-重传检测"><a href="#TCP-重传检测" class="headerlink" title="TCP 重传检测"></a>TCP 重传检测</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182057467.png" alt="image-20261201182057467"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182111193.png" alt="image-20261201182111193"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182151941.png" alt="image-20261201182151941"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182215314.png" alt="image-20261201182215314"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182226448.png" alt="image-20261201182226448"></th></tr></thead></table><hr><h2 id="心跳线"><a href="#心跳线" class="headerlink" title="心跳线"></a>心跳线</h2><p><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182542704.png" alt="image-20261201182542704"></p><hr><h2 id="Speedtest"><a href="#Speedtest" class="headerlink" title="Speedtest"></a>Speedtest</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182301251.png" alt="image-20261201182301251"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182336063.png" alt="image-20261201182336063"></th></tr></thead></table><hr><h2 id="Speedtest（本地电信-100M-·-Rrality）"><a href="#Speedtest（本地电信-100M-·-Rrality）" class="headerlink" title="Speedtest（本地电信 100M · Rrality）"></a>Speedtest（本地电信 100M · Rrality）</h2><table><thead><tr><th align="center">多线程</th><th align="center">单线程</th></tr></thead><tbody><tr><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185931790.png" alt="image-20261201185931790"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201190131164.png" alt="image-20261201190131164"></td></tr></tbody></table><hr><h2 id="IPerf3·单线程（DMIT-HKG-T1）"><a href="#IPerf3·单线程（DMIT-HKG-T1）" class="headerlink" title="IPerf3·单线程（DMIT HKG T1）"></a>IPerf3·单线程（DMIT HKG T1）</h2><table><thead><tr><th align="center">UP</th><th align="center">DOWN</th></tr></thead><tbody><tr><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182624941.png" alt="image-20261201182624941"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201182636084.png" alt="image-20261201182636084"></td></tr></tbody></table><hr><h2 id="IPerf3·单线程（本地电信-100M）"><a href="#IPerf3·单线程（本地电信-100M）" class="headerlink" title="IPerf3·单线程（本地电信 100M）"></a>IPerf3·单线程（本地电信 100M）</h2><table><thead><tr><th align="center">UP</th><th align="center">DOWN</th></tr></thead><tbody><tr><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185813716.png" alt="image-20261201185813716"></td><td align="center"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201185758298.png" alt="image-20261201185758298"></td></tr></tbody></table><hr><h2 id="Cloudflare（本地电信-100M-·-Rrality）"><a href="#Cloudflare（本地电信-100M-·-Rrality）" class="headerlink" title="Cloudflare（本地电信 100M · Rrality）"></a>Cloudflare（本地电信 100M · Rrality）</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183956390.png" alt="image-20261201183956390"></th></tr></thead></table><hr><h2 id="Fast（本地电信-100M-·-Rrality）"><a href="#Fast（本地电信-100M-·-Rrality）" class="headerlink" title="Fast（本地电信 100M · Rrality）"></a>Fast（本地电信 100M · Rrality）</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183719678.png" alt="image-20261201183719678"></th></tr></thead></table><hr><h2 id="Fiber-（本地电信-100M-·-Rrality）"><a href="#Fiber-（本地电信-100M-·-Rrality）" class="headerlink" title="Fiber （本地电信 100M · Rrality）"></a>Fiber （本地电信 100M · Rrality）</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183524966.png" alt="image-20261201183524966"></th></tr></thead></table><hr><h2 id="YouTube（本地电信-100M-·-Rrality）"><a href="#YouTube（本地电信-100M-·-Rrality）" class="headerlink" title="YouTube（本地电信 100M · Rrality）"></a>YouTube（本地电信 100M · Rrality）</h2><table><thead><tr><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183327201.png" alt="image-20261201183327201"></th><th><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183351990.png" alt="image-20261201183351990"></th></tr></thead></table><hr><h2 id="过盾测试"><a href="#过盾测试" class="headerlink" title="过盾测试"></a>过盾测试</h2><hr><p><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201190556457.png" alt="image-20261201190556457"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183203978.png" alt="image-20261201183203978"></p><hr><h2 id="IP检测"><a href="#IP检测" class="headerlink" title="IP检测"></a>IP检测</h2><p><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183009593.png" alt="image-20261130180436748"><img src="https://cdn.jsdelivr.net/gh/Skylush/tuchuang@main/img/image-20261201183030103.png" alt="image-20261201183030103"></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 日本 VPS 测评 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> VPS测评 </tag>
+            
+            <tag> 日本 </tag>
+            
+            <tag> SmartHost </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>【测评】【ServerHost VPS】【ServerHost LA】</title>
       <link href="/posts/ServerHost%20LA/"/>
       <url>/posts/ServerHost%20LA/</url>
@@ -422,9 +451,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> BandwagonHost </tag>
-            
             <tag> 美国 </tag>
+            
+            <tag> BandwagonHost </tag>
             
         </tags>
       
@@ -451,9 +480,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> BandwagonHost </tag>
-            
             <tag> 美国 </tag>
+            
+            <tag> BandwagonHost </tag>
             
         </tags>
       
@@ -741,9 +770,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> BandwagonHost </tag>
-            
             <tag> 美国 </tag>
+            
+            <tag> BandwagonHost </tag>
             
         </tags>
       
@@ -857,9 +886,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> BandwagonHost </tag>
-            
             <tag> 美国 </tag>
+            
+            <tag> BandwagonHost </tag>
             
         </tags>
       
@@ -944,9 +973,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> 新加坡 </tag>
-            
             <tag> LIASAIL </tag>
+            
+            <tag> 新加坡 </tag>
             
         </tags>
       
@@ -1205,9 +1234,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> BandwagonHost </tag>
-            
             <tag> 美国 </tag>
+            
+            <tag> BandwagonHost </tag>
             
         </tags>
       
@@ -1611,9 +1640,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> 马来西亚 </tag>
-            
             <tag> Geelinx </tag>
+            
+            <tag> 马来西亚 </tag>
             
         </tags>
       
@@ -1872,9 +1901,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> OVHcloud </tag>
-            
             <tag> 新加坡 </tag>
+            
+            <tag> OVHcloud </tag>
             
         </tags>
       
@@ -2104,9 +2133,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> 香港 </tag>
-            
             <tag> BandwagonHost </tag>
+            
+            <tag> 香港 </tag>
             
         </tags>
       
@@ -2742,9 +2771,9 @@
             
             <tag> VPS测评 </tag>
             
-            <tag> 香港 </tag>
-            
             <tag> BandwagonHost </tag>
+            
+            <tag> 香港 </tag>
             
         </tags>
       
