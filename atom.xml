@@ -5,8 +5,24 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-12-01T11:34:52.601Z</updated>
+  <updated>2026-12-02T14:44:45.761Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>HostDzire LAX-USA Cloud VPS</title>
+    <link href="https://blog.ooork.com/posts/HostDzire%20LAX-USA%20Cloud%20VPS/"/>
+    <id>https://blog.ooork.com/posts/HostDzire%20LAX-USA%20Cloud%20VPS/</id>
+    <published>2026-12-02T12:50:19.000Z</published>
+    <updated>2026-12-02T12:50:19.000Z</updated>
+    <summary>HostDzire LAX-USA Cloud VPS 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
+  <entry>
+    <title>Naranja Black Friday 2026-BF26-SSD-4GB NL</title>
+    <link href="https://blog.ooork.com/posts/Naraja%20Black%20Friday%202026-BF26-SSD-4GB%20NL/"/>
+    <id>https://blog.ooork.com/posts/Naraja%20Black%20Friday%202026-BF26-SSD-4GB%20NL/</id>
+    <published>2026-12-02T09:41:46.000Z</published>
+    <updated>2026-12-02T09:41:46.000Z</updated>
+    <summary>Naranja Black Friday 2026-BF26-SSD-4GB NL 荷兰 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>SmartHost Japan</title>
     <link href="https://blog.ooork.com/posts/SmartHost%20Japan/"/>
@@ -390,21 +406,5 @@
     <published>2026-07-26T04:54:40.000Z</published>
     <updated>2026-07-26T04:54:40.000Z</updated>
     <summary>Orange BASIC-AP-1 JP 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>Orange BASIC-AP-1 HK</title>
-    <link href="https://blog.ooork.com/posts/Orange%20BASIC-AP-1%20HK/"/>
-    <id>https://blog.ooork.com/posts/Orange%20BASIC-AP-1%20HK/</id>
-    <published>2026-07-25T10:55:28.000Z</published>
-    <updated>2026-07-25T10:55:28.000Z</updated>
-    <summary>Orange BASIC-AP-1 HK 香港 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>Orange BASIC-AP-1 SG</title>
-    <link href="https://blog.ooork.com/posts/Orange%20BASIC-AP-1%20SG/"/>
-    <id>https://blog.ooork.com/posts/Orange%20BASIC-AP-1%20SG/</id>
-    <published>2026-07-25T10:55:01.000Z</published>
-    <updated>2026-07-25T10:55:01.000Z</updated>
-    <summary>Orange BASIC-AP-1 SG 新加坡 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>
