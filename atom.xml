@@ -5,8 +5,16 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-12-04T09:12:25.200Z</updated>
+  <updated>2026-12-08T10:23:05.996Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>Godlike Ultra 2 USA West</title>
+    <link href="https://blog.ooork.com/posts/Godlike%20Ultra%202%20USA%20West/"/>
+    <id>https://blog.ooork.com/posts/Godlike%20Ultra%202%20USA%20West/</id>
+    <published>2026-12-08T10:21:50.000Z</published>
+    <updated>2026-12-08T10:21:50.000Z</updated>
+    <summary>Godlike Ultra 2 USA West 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>蔭雲 US ISP</title>
     <link href="https://blog.ooork.com/posts/%E8%94%AD%E9%9B%B2%20US%20ISP/"/>
@@ -398,13 +406,5 @@
     <published>2026-08-03T12:39:22.000Z</published>
     <updated>2026-08-03T12:39:22.000Z</updated>
     <summary>ServerHost VPS 7950X3D 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>ServerHost VPS 14900K</title>
-    <link href="https://blog.ooork.com/posts/ServerHost%20VPS%2014900K/"/>
-    <id>https://blog.ooork.com/posts/ServerHost%20VPS%2014900K/</id>
-    <published>2026-08-01T04:33:45.000Z</published>
-    <updated>2026-08-01T04:33:45.000Z</updated>
-    <summary>ServerHost VPS 14900K 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>
