@@ -5,8 +5,24 @@
   <link href="https://blog.ooork.com/atom.xml" rel="self"/>
   <link href="https://blog.ooork.com/"/>
   <id>https://blog.ooork.com/</id>
-  <updated>2026-12-09T04:08:27.419Z</updated>
+  <updated>2026-12-26T08:40:12.097Z</updated>
   <author><name>Lusky</name></author>
+  <entry>
+    <title>Zouter JP BGP Global- Standard 原生</title>
+    <link href="https://blog.ooork.com/posts/Zouter%20JP%20BGP%20Global-%20Standard%20%E5%8E%9F%E7%94%9F/"/>
+    <id>https://blog.ooork.com/posts/Zouter%20JP%20BGP%20Global-%20Standard%20%E5%8E%9F%E7%94%9F/</id>
+    <published>2026-12-26T08:38:43.000Z</published>
+    <updated>2026-12-26T08:38:43.000Z</updated>
+    <summary>Zouter JP BGP Global- Standard 原生 日本 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
+  <entry>
+    <title>Zouter HK BGP Global- Standard</title>
+    <link href="https://blog.ooork.com/posts/Zouter%20HK%20BGP%20Global-%20Standard/"/>
+    <id>https://blog.ooork.com/posts/Zouter%20HK%20BGP%20Global-%20Standard/</id>
+    <published>2026-12-26T08:19:59.000Z</published>
+    <updated>2026-12-26T08:19:59.000Z</updated>
+    <summary>Zouter HK BGP Global- Standard 香港 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
+  </entry>
   <entry>
     <title>Godlike Ultra 2 USA West</title>
     <link href="https://blog.ooork.com/posts/Godlike%20Ultra%202%20USA%20West/"/>
@@ -390,21 +406,5 @@
     <published>2026-08-21T09:40:23.000Z</published>
     <updated>2026-08-21T09:40:23.000Z</updated>
     <summary>BWH Los Angeles DC9 CN2GIA 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>Cloudnium Toronto CAN</title>
-    <link href="https://blog.ooork.com/posts/Cloudnium%20Toronto%20CAN/"/>
-    <id>https://blog.ooork.com/posts/Cloudnium%20Toronto%20CAN/</id>
-    <published>2026-08-19T10:05:00.000Z</published>
-    <updated>2026-08-19T10:05:00.000Z</updated>
-    <summary>Cloudnium Toronto CAN 加拿大 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
-  </entry>
-  <entry>
-    <title>ServerHost VPS 7950X3D</title>
-    <link href="https://blog.ooork.com/posts/ServerHost%20VPS%207950X3D/"/>
-    <id>https://blog.ooork.com/posts/ServerHost%20VPS%207950X3D/</id>
-    <published>2026-08-03T12:39:22.000Z</published>
-    <updated>2026-08-03T12:39:22.000Z</updated>
-    <summary>ServerHost VPS 7950X3D 美国 VPS 测评，整理机器配置、硬件性能、三网延迟、去程回程路由、IP 质量、流媒体解锁、Speedtest 与网络稳定性数据。</summary>
   </entry>
 </feed>
